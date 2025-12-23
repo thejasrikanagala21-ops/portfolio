@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theja Sri - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Theja Sri</div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Portfolio</h1>
+        <p class="page-subtitle">Selected work in UI/UX, web development, embedded systems, and events</p>
+      </div>
+    </section>
+
+    <section class="portfolio-content">
+      <div class="container">
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="electronics">Electronics</button>
+          <button class="filter-btn" data-filter="events">Events</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- UI/UX -->
+          <article class="portfolio-item uiux" data-category="uiux">
+            <h3 class="portfolio-title">ENGAGE App – UI/UX Interface</h3>
+            <p class="portfolio-text">
+              Designed the complete UI/UX for ENGAGE, focusing on clear navigation, card‑based layouts, and mobile‑first interaction flows to keep users engaged with event updates and tasks. 
+            </p>
+          </article>
+
+          <!-- Web -->
+          <article class="portfolio-item web" data-category="web">
+            <h3 class="portfolio-title">Personal Portfolio Website</h3>
+            <p class="portfolio-text">
+              Built this multi‑page portfolio site using HTML, CSS, and JavaScript to showcase projects, skills, and experience in a clean, responsive layout. 
+            </p>
+          </article>
+
+          <article class="portfolio-item web" data-category="web">
+            <h3 class="portfolio-title">Model United Nations Website</h3>
+            <p class="portfolio-text">
+              Developed a Model UN website from scratch, structuring content for committees, schedules, and registration while keeping the interface simple for first‑time participants. 
+            </p>
+          </article>
+
+          <!-- Embedded / hardware -->
+          <article class="portfolio-item electronics" data-category="Electronics">
+            <h3 class="portfolio-title">Intruder Alarm – Laser & LDR</h3>
+            <p class="portfolio-text">
+              Implemented an intruder detection system using a laser and LDR sensor to trigger alerts, applying digital systems design and basic hardware interfacing skills. 
+            </p>
+          </article>
+
+          <article class="portfolio-item electronics" data-category="Electronics">
+            <h3 class="portfolio-title">AI‑Driven Prosthetics Concept</h3>
+            <p class="portfolio-text">
+              Proposed an AI‑driven prosthetics concept focused on affordability, personalization, and rapid production, exploring how intelligent control can improve accessibility. 
+            </p>
+          </article>
+
+          <!-- Events / Aurora -->
+          <article class="portfolio-item events" data-category="events">
+            <h3 class="portfolio-title">Aurora Events – Branding & Launch</h3>
+            <p class="portfolio-text">
+              Co‑founded Aurora Events as a student‑run studio; created brand identity, promotional designs, and event workflows for intimate gatherings, while balancing academics and tech projects.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
